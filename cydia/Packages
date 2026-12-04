@@ -1,23 +1,4 @@
 Package: vn.grammini.app
-Version: 2.0.12
-Architecture: iphoneos-arm
-Maintainer: GramMini
-Installed-Size: 13040
-Depends: firmware (>= 5.0), mobilesubstrate
-Filename: debs/vn.grammini.app_2.0.12_iphoneos-arm.deb
-Size: 6371740
-MD5sum: 353717bf589f1c305b2796536e94edd6
-SHA1: b020b788a5ba6250a4db3d8acdd39dfb6dc9f74b
-SHA256: 3474a5e2a344786b17a08d0512fb46ad854436934cd0ca182f7f098aefb72799
-Section: Social
-Description: Nhan tin Telegram tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dung Telegram API). Co MTProxy, goi thoai.
-Author: GramMini
-Icon: file:///Applications/GramMini.app/Icon@2x.png
-Name: GramMini
-Depiction: https://itovn.github.io/GramMini/cydia/depiction.html
-Homepage: https://itovn.github.io/GramMini/
-
-Package: vn.grammini.app
 Version: 2.0.13
 Architecture: iphoneos-arm
 Maintainer: GramMini
@@ -47,6 +28,25 @@ Size: 6371952
 MD5sum: 634567ccb59aed38d1bd559a16dc07e9
 SHA1: 01143a9b637679fa0d4af69c92b7a8503b2a55fc
 SHA256: 293f43ff918963fa9bba1c7704b3b92978ea080584eb5241f6c618abb07611f4
+Section: Social
+Description: Nhan tin Telegram tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dung Telegram API). Co MTProxy, goi thoai.
+Author: GramMini
+Icon: file:///Applications/GramMini.app/Icon@2x.png
+Name: GramMini
+Depiction: https://itovn.github.io/GramMini/cydia/depiction.html
+Homepage: https://itovn.github.io/GramMini/
+
+Package: vn.grammini.app
+Version: 2.0.15
+Architecture: iphoneos-arm
+Maintainer: GramMini
+Installed-Size: 13044
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/vn.grammini.app_2.0.15_iphoneos-arm.deb
+Size: 6373182
+MD5sum: 1f9fc21d0e1c752f85521c8daa0c504b
+SHA1: 2cacc9f61101e59004d7e730fb8f3aa7d4d21313
+SHA256: a4997ce087ec0ceaeaa8297fb1c13206caf99cdf563438dc11efaf5f27b7cbd1
 Section: Social
 Description: Nhan tin Telegram tren iPhone / iPad iOS 5 / iOS 6 (ung dung khong chinh thuc, dung Telegram API). Co MTProxy, goi thoai.
 Author: GramMini
