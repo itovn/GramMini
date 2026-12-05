@@ -7,10 +7,10 @@ Architectures: iphoneos-arm
 Components: main
 Description: GramMini — Telegram cho iPhone / iPad iOS 5 / iOS 6 đã jailbreak — https://itovn.github.io/GramMini/
 MD5Sum:
- ebaf52211cafe9e5259d11de026a839c 2190 Packages
- 60fba8197a7b615f4721cb3c3b26fd60 717 Packages.gz
- 9b9f9e31ce7e41a1de9429f5acd7a909 878 Packages.bz2
+ ca9f2383527191b8c4236a30cabd81fa 2190 Packages
+ 59b59e77f63b13c5febd4e38574c8dc6 717 Packages.gz
+ 1346e2574a83646faffaa3d44c4a01fc 888 Packages.bz2
 SHA256:
- 6e38a41fe5b752d1211d07bb070deea1fcb2bc5453ef5f0cf51847c9c7d48a74 2190 Packages
- 1e9833fa1824009e9748d0db0f7f3c345af1ebd73a6809825ec0a296b3cebf0e 717 Packages.gz
- 3a9ca792d84cbcd7392599da1cb0f0425d052bb1f5570278750f400c1cda60f4 878 Packages.bz2
+ 15f7225c329fcaae89ad04ef4e84feed4b71c8fbb0bcfac1d3b840f345f1a498 2190 Packages
+ 9fef885bd7b7dde77ae20f7e57b3d521ac332bf1ea7ce62c39dae4c58b20c4e7 717 Packages.gz
+ 5af95e7ea74e6975d1bf97797b0f280d6bf7bab60a7f11335558097b388bba99 888 Packages.bz2
